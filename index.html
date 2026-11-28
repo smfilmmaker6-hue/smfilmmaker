@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>SM FILMMAKER | Producción audiovisual</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--red:#e21b2d;--silver:#b9bcc2;--muted:#85888e;--line:#292929}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f3f3f3;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090909ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:2px;font-size:21px}.brand b{color:var(--red)}.brand span{color:var(--silver)}
+nav .links{display:flex;gap:24px;color:#c4c4c4;font-size:13px}
+.hero{min-height:580px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 75% 45%,#451017 0%,#1b0b0d 23%,#090909 62%)}
+.eyebrow{color:var(--red);font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}
+h1{font-size:clamp(48px,9vw,100px);line-height:.92;letter-spacing:-4px;margin:20px 0}
+h1 span{color:var(--red)}.hero p{max-width:590px;color:#c1c1c1;font-size:18px;line-height:1.7}
+.cta{display:inline-block;margin-top:20px;background:var(--red);padding:14px 22px;font-weight:bold;font-size:13px;letter-spacing:1px}
+section{padding:82px 0;border-bottom:1px solid var(--line)}.section-tag{color:var(--red);font-size:11px;letter-spacing:3px;text-transform:uppercase}
+h2{font-size:clamp(30px,5vw,48px);margin:12px 0 18px;letter-spacing:-1px}
+.intro{color:#aaa;line-height:1.7;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.card{background:var(--panel);border:1px solid var(--line);padding:24px;min-height:150px}
+.card .num{color:var(--red);font-size:12px;letter-spacing:2px}.card h3{margin:16px 0 8px}.card p{color:#9b9b9b;line-height:1.6;font-size:14px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.video{background:#101010;border:1px solid var(--line);padding:12px}.video iframe{width:100%;height:480px;border:0;background:#000}.video small{display:block;color:var(--silver);padding:12px 4px 2px}
+.placeholder{border:1px dashed #555;padding:28px;color:#aaa;text-align:center;line-height:1.6}
+.contact{background:linear-gradient(120deg,#17090b,#0b0b0b 65%)}.contact strong{color:var(--red)}
+footer{padding:28px 0;color:#777;font-size:12px;display:flex;justify-content:space-between;gap:15px}
+@media(max-width:700px){nav{height:auto;min-height:68px;flex-wrap:wrap;padding:15px 0}.links{width:100%;justify-content:space-between;gap:8px!important;font-size:11px!important}.hero{min-height:520px}.grid,.video-grid{grid-template-columns:1fr}.video iframe{height:430px}section{padding:60px 0}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#"><b>SM</b> <span>FILMMAKER</span></a>
+<div class="links"><a href="#servicios">SERVICIOS</a><a href="#trabajos">TRABAJOS</a><a href="#contacto">CONTACTO</a></div>
+</nav></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">FPV · DRONE · VIDEO PRODUCTION</div>
+<h1>IMÁGENES<br>CON <span>IMPACTO.</span></h1>
+<p>Producción audiovisual y grabaciones FPV en Mar del Plata. Creamos videos dinámicos para marcas, espacios, eventos e inmobiliarias.</p>
+<a class="cta" href="#trabajos">VER PRODUCCIONES</a>
+</div></div>
+<section id="servicios"><div class="wrap">
+<div class="section-tag">Qué hacemos</div><h2>Servicios audiovisuales</h2>
+<p class="intro">Contenidos visuales pensados para mostrar cada espacio, transmitir su identidad y captar la atención.</p>
+<div class="grid">
+<div class="card"><div class="num">01 / FPV</div><h3>Grabaciones FPV</h3><p>Recorridos dinámicos y tomas inmersivas para bares, eventos, comercios y espacios.</p></div>
+<div class="card"><div class="num">02 / DRONE</div><h3>Tomas aéreas</h3><p>Perspectivas aéreas para destacar propiedades, exteriores y locaciones.</p></div>
+<div class="card"><div class="num">03 / POST</div><h3>Edición de video</h3><p>Edición audiovisual para reels y contenido destinado a redes sociales.</p></div>
+</div></div></section>
+<section id="trabajos"><div class="wrap">
+<div class="section-tag">Portfolio</div><h2>Trabajos realizados</h2>
+<p class="intro">Una selección de producciones de SM FILMMAKER. Los videos se muestran desde Instagram para mantener el sitio liviano.</p>
+<div class="video-grid" id="videos">
+<div class="video"><iframe src="https://www.instagram.com/p/DRfwKKyjcku/embed" loading="lazy" allowtransparency="true" allowfullscreen title="Trabajo SM FILMMAKER 1"></iframe><small>Producción destacada</small></div>
+<div class="video"><iframe src="https://www.instagram.com/p/DQomSx3DurO/embed" loading="lazy" allowtransparency="true" allowfullscreen title="Trabajo SM FILMMAKER 2"></iframe><small>Producción destacada</small></div>
+<div class="video"><iframe src="https://www.instagram.com/p/DS_Emq6AOk0/embed" loading="lazy" allowtransparency="true" allowfullscreen title="Trabajo SM FILMMAKER 3"></iframe><small>Producción destacada</small></div>
+<div class="video"><iframe src="https://www.instagram.com/p/DRIv9T_DfcG/embed" loading="lazy" allowtransparency="true" allowfullscreen title="Trabajo SM FILMMAKER 4"></iframe><small>Producción destacada</small></div>
+</div>
+</div></section>
+<section class="contact" id="contacto"><div class="wrap">
+<div class="section-tag">Hablemos de tu proyecto</div><h2>¿Filmamos algo <strong>increíble?</strong></h2>
+<p class="intro">Mar del Plata · Buenos Aires, Argentina</p>
+<a class="cta" href="https://www.instagram.com/smfilmmaker/" target="_blank" rel="noopener">CONTACTAR POR INSTAGRAM</a>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 SM FILMMAKER</span><span>FPV · DRONE · VIDEO PRODUCTION</span></footer>
+</body></html>
